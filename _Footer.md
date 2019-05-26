@@ -1,1 +1,1 @@
-[Back to Index](https://github.com/tommysundling/CloudMethodology/wiki)
+[Back to Home](https://github.com/tommysundling/CloudMethodology/wiki)
