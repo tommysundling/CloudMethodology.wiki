@@ -6,5 +6,5 @@ The goal of the wiki is to document some thoughts I have around Azure Governance
 
 ## Azure Solution Development
 
-* Monitoring
+* [Monitoring](https://github.com/tommysundling/CloudMethodology/wiki/Monitoring)
   * [Create performance baseline](https://github.com/tommysundling/CloudMethodology/wiki/Create-performance-baseline)
